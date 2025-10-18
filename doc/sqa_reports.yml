@@ -1,0 +1,6 @@
+Applications:
+    chick:
+        app_types:
+            - chickApp
+        content_directory: ${ROOT_DIR}/doc/content
+        log_default: WARNING
